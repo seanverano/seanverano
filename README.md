@@ -13,14 +13,8 @@
       
 <hr>
       
-<p align="center">
-  🚀 In pursuit of seeking opportunities as a junior web/software developer <br><br>
-    🌱 while actively learning C# and Python to build a solid foundation in development <br><br>
-  🏗️ also currently working on <a href="https://github.com/seanverano/daily-reboot" target="_blank">Reboost </a>  <br><br>
-  💬 ask me about world history, geopolitics, or anything related to Korean culture – I love discussing diverse topics! <br>
-</p>
+
 <details>
-<summary align="center"><b>BONUS FACT</b></summary>
     <p align="center">😄 when I was an engineering student in college, the only subject that I failed was related to computer programming, but that roadblock motivated my transition into the digital realm. 
         <i><span style="font-size: larger;"><br><br>What doesn’t kill you makes you stronger, right?</span></i>
 </details>
